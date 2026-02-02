@@ -1,0 +1,397 @@
+/* Google Fonts - Poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #B88E2F;
+    --secondary-color: #FFF3E3;
+    --text-dark: #333333;
+    --text-muted: #666666;
+    --bg-light: #F4F5F7;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+}
+
+/* Typography Utilities */
+.text-primary-gold {
+    color: var(--primary-color);
+}
+
+.bg-cream {
+    background-color: var(--secondary-color);
+}
+
+.bg-light-gray {
+    background-color: var(--bg-light);
+}
+
+/* Buttons */
+.btn-gold {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 15px 40px;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    background-color: #9e7a27;
+    color: var(--white);
+}
+
+.btn-outline-gold {
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 10px 30px;
+    font-weight: 600;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.btn-outline-gold:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+/* Sections Global */
+section {
+    padding: 60px 0;
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 0;
+    background: var(--white);
+}
+
+.navbar-brand img {
+    height: 40px;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #000 !important;
+    margin: 0 15px;
+}
+
+.nav-icons a {
+    color: #000;
+    margin-left: 20px;
+    font-size: 20px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: url('https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.hero-content-box {
+    background-color: var(--secondary-color);
+    padding: 40px;
+    max-width: 500px;
+    margin-right: 5%;
+    border-radius: 5px;
+}
+
+.hero-content-box span {
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero-content-box h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 10px 0 20px 0;
+}
+
+/* Product Cards */
+.product-card {
+    background: var(--bg-light);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-img-wrapper {
+    position: relative;
+}
+
+.product-img-wrapper img {
+    height: 300px;
+    object-fit: cover;
+}
+
+.product-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.product-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(51, 51, 51, 0.7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.product-card:hover .product-overlay {
+    opacity: 1;
+}
+
+.product-details {
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.product-name {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.product-desc {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.product-price {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.price-old {
+    text-decoration: line-through;
+    color: #B0B0B0;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+/* Benefits Section */
+.benefits-section {
+    background-color: #FAF3EA;
+    /* A slightly more accurate cream for the features bar */
+}
+
+.benefits-section i {
+    font-size: 40px !important;
+}
+
+.benefits-section h5 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #242424;
+}
+
+.benefits-section p {
+    font-size: 14px;
+    color: #898989 !important;
+}
+
+/* --- Added for Polish --- */
+.category-card {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+}
+
+.category-card img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+/* Furniture Gallery Grid */
+.furniture-gallery {
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.gallery-grid {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    height: 720px;
+    position: relative;
+    padding: 0 10px;
+}
+
+.gallery-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.gallery-col img {
+    width: 100%;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.gallery-col img:hover {
+    filter: brightness(0.8);
+    transform: scale(1.02);
+}
+
+/* Column Specifics */
+.col-left-1 {
+    width: 10%;
+    align-items: flex-end;
+    justify-content: flex-end;
+}
+
+.col-left-2 {
+    width: 30%;
+    align-items: flex-end;
+    justify-content: flex-start;
+}
+
+.col-center {
+    width: 20%;
+    justify-content: center;
+}
+
+.col-right-1 {
+    width: 25%;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.col-right-2 {
+    width: 15%;
+    align-items: flex-start;
+}
+
+/* Image Scales & Positions */
+.img-shelf {
+    height: 380px;
+    width: 80px;
+    transform: translateY(-30px);
+}
+
+.img-chair {
+    height: 320px;
+    width: 100%;
+}
+
+.img-desk {
+    height: 310px;
+    width: 100%;
+}
+
+.img-stools {
+    height: 240px;
+    width: 80%;
+}
+
+.img-dining-main {
+    height: 390px;
+    width: 100%;
+}
+
+.img-bedroom {
+    height: 350px;
+    width: 100%;
+}
+
+.img-frame {
+    height: 240px;
+    width: 70%;
+}
+
+.img-brick {
+    height: 430px;
+    width: 100%;
+    transform: translateY(-50px);
+}
+
+.img-kitchen {
+    height: 190px;
+    width: 80%;
+}
+
+@media (max-width: 991px) {
+    .gallery-grid {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-col {
+        width: 100% !important;
+        align-items: center !important;
+    }
+
+    .gallery-col img {
+        height: 300px !important;
+        width: 100% !important;
+        transform: none !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .hero-content-box {
+        margin: 40px auto;
+        max-width: 90%;
+    }
+
+    .hero-section {
+        justify-content: center;
+        height: auto;
+        padding: 100px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .category-card img {
+        height: 350px;
+    }
+}
